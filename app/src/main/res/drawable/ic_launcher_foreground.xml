@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Apple's Siri Remote, as in the Apple TV Remote icon, drawn at the size of Mudita's own app glyphs and centred
+     on the tile (the "15" home-screen tile in Kompakt Shortcuts uses the same drawing): Mudita's tile outline, a slim
+     remote outline at the tile's line weight, a solid clickpad, then its buttons (two, then one beside the volume
+     rocker, then one). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Mudita's tile: 2.3 units (3.4 px) line, radius 16, as checked on the phone. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3"
+        android:pathData="M35.6,19.6 H72.4 A16,16 0 0 1 88.4,35.6 V72.4 A16,16 0 0 1 72.4,88.4 H35.6 A16,16 0 0 1 19.6,72.4 V35.6 A16,16 0 0 1 35.6,19.6 Z" />
+    <!-- Scaled to Mudita's glyph size; the outline is 2.3 / 0.9 so it comes out at the tile's weight. -->
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.9" android:scaleY="0.9">
+        <path android:strokeColor="#000000" android:strokeWidth="2.55" android:fillColor="#00000000"
+            android:pathData="M49.8,35.1 H58.2 A4.2,4.2 0 0 1 62.4,39.3 V68.7 A4.2,4.2 0 0 1 58.2,72.9 H49.8 A4.2,4.2 0 0 1 45.6,68.7 V39.3 A4.2,4.2 0 0 1 49.8,35.1 Z" />
+        <path android:fillColor="#000000" android:pathData="M54,43.5 m-5.3,0 a5.3,5.3 0 1,0 10.6,0 a5.3,5.3 0 1,0 -10.6,0" />
+        <path android:fillColor="#000000" android:pathData="M50.85,53.3 m-2.05,0 a2.05,2.05 0 1,0 4.1,0 a2.05,2.05 0 1,0 -4.1,0" />
+        <path android:fillColor="#000000" android:pathData="M57.15,53.3 m-2.05,0 a2.05,2.05 0 1,0 4.1,0 a2.05,2.05 0 1,0 -4.1,0" />
+        <path android:fillColor="#000000" android:pathData="M50.85,59.25 m-2.05,0 a2.05,2.05 0 1,0 4.1,0 a2.05,2.05 0 1,0 -4.1,0" />
+        <path android:fillColor="#000000" android:pathData="M50.85,65.2 m-2.05,0 a2.05,2.05 0 1,0 4.1,0 a2.05,2.05 0 1,0 -4.1,0" />
+        <path android:strokeColor="#000000" android:strokeWidth="4.1" android:strokeLineCap="round" android:pathData="M57.15,59.25 V65.2" />
+    </group>
+</vector>

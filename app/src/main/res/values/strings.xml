@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/words.py from its one table of every language. Change the words there, not here. -->
+<resources>
+    <string name="app_name" translatable="false">TV Remote</string>
+    <string name="made_by_value" translatable="false">Slow Pixels (David Altizer)</string>
+    <string name="support_email" translatable="false">david@slowpixels.com</string>
+    <string name="coffee_address" translatable="false">slowpixels.com/coffee</string>
+    <string name="apple_tv" translatable="false">Apple TV</string>
+    <string name="client_ios18" translatable="false">iOS 18</string>
+    <!-- The app's short name: under its icon, and the title of its main screens, beside three icons (13 letters at most). A TV remote control; where that's too long, the word for a remote control, which means a TV's anyway. -->
+    <string name="remote">TV Remote</string>
+    <!-- Bold line the first time the app opens. -->
+    <string name="list_intro_title">Control your Apple TV</string>
+    <!-- Under it: what the app does. -->
+    <string name="list_intro">This phone works as a remote for an Apple TV on the same Wi‑Fi.</string>
+    <!-- Three numbered steps, each on its own line (\n). The code is the 4-digit one the TV shows. -->
+    <string name="list_steps">1. Turn on the Apple TV.\n2. Connect this phone to the same Wi‑Fi.\n3. Choose the Apple TV below, then type the code it shows on the TV.</string>
+    <!-- While it searches the Wi-Fi for the first time. -->
+    <string name="list_looking">Looking for Apple TVs…</string>
+    <!-- After a few seconds with nothing found. -->
+    <string name="list_none_found">No Apple TV found yet. Check that both are on the same Wi‑Fi.</string>
+    <!-- While it looks for the paired Apple TV. %1$s: its name, such as Living Room. -->
+    <string name="looking_for">Looking for %1$s…</string>
+    <!-- The same, when more than one Apple TV is paired. -->
+    <string name="looking_for_yours">Looking for your Apple TVs…</string>
+    <!-- Bold line when the paired Apple TV isn't on this network. %1$s: its name. -->
+    <string name="away_title">%1$s isn\'t on this Wi‑Fi</string>
+    <!-- The same, when more than one Apple TV is paired. -->
+    <string name="away_title_yours">Your Apple TV isn\'t on this Wi‑Fi</string>
+    <!-- Under it: what to do. -->
+    <string name="away_body">To use it, connect this phone to the same Wi‑Fi as the Apple TV, and check the TV is on.</string>
+    <!-- When no other Apple TV is around either. -->
+    <string name="away_no_other">No other Apple TV is on this Wi‑Fi.</string>
+    <!-- When other Apple TVs are here. %1$s: the paired one's name. -->
+    <string name="away_or_pair">Or choose an Apple TV below and type the code it shows. %1$s stays paired.</string>
+    <!-- The same, when more than one Apple TV is paired. -->
+    <string name="away_or_pair_yours">Or choose an Apple TV below and type the code it shows. Your Apple TV stays paired.</string>
+    <!-- Bold line over the list of Apple TVs found. -->
+    <string name="choose_tv">Choose an Apple TV</string>
+    <!-- Under an Apple TV's name in the list: already paired. -->
+    <string name="paired">Paired</string>
+    <!-- Under an Apple TV's name in the list: not paired yet. -->
+    <string name="tap_to_pair">Tap to pair</string>
+    <!-- Screen title (it cuts off if long). %1$s: the Apple TV's name. -->
+    <string name="pair_with">Pair with %1$s</string>
+    <!-- Under the title. -->
+    <string name="pin_note">Type the 4‑digit code shown on the TV. You only do this once.</string>
+    <!-- Grey placeholder in the box for the code. -->
+    <string name="code">Code</string>
+    <!-- Big button: pair with the code typed. -->
+    <string name="pair">Pair</string>
+    <!-- Button. -->
+    <string name="cancel">Cancel</string>
+    <!-- Line while the Apple TV is asked to show its code. %1$s: its name. -->
+    <string name="asking_code">Asking %1$s for a code…</string>
+    <!-- Line while it pairs. -->
+    <string name="pairing_progress">Pairing…</string>
+    <!-- When the Apple TV wouldn't start pairing. %1$s: the reason, a sentence from below or a technical name. -->
+    <string name="pairing_start_failed">Couldn\'t start pairing: %1$s</string>
+    <!-- When pairing didn't work. %1$s: the reason, a sentence from below or a technical name. -->
+    <string name="pairing_failed">Pairing failed: %1$s</string>
+    <!-- The Apple TV's answer: the code typed was wrong. -->
+    <string name="err_wrong_code">Wrong code. Try again.</string>
+    <!-- The Apple TV's answer: it's pairing with something else. -->
+    <string name="err_busy">The Apple TV is busy pairing. Wait a few seconds and try again.</string>
+    <!-- The Apple TV's answer: it has paired with too many remotes. -->
+    <string name="err_too_many_devices">The Apple TV has too many paired devices.</string>
+    <!-- The Apple TV's answer: too many wrong codes. -->
+    <string name="err_too_many_tries">Too many tries. Wait a minute, then try again.</string>
+    <!-- The Apple TV's answer: it can't pair now. -->
+    <string name="err_not_ready">The Apple TV isn\'t ready to pair.</string>
+    <!-- Any other answer. %1$d: the Apple TV's error number. -->
+    <string name="err_pairing_code">Pairing failed (error %1$d).</string>
+    <!-- The Apple TV didn't answer the request to pair. -->
+    <string name="err_no_start">The Apple TV didn\'t start pairing.</string>
+    <!-- Pairing stopped part way. -->
+    <string name="err_no_finish">Pairing didn\'t finish.</string>
+    <!-- The Apple TV went quiet. -->
+    <string name="err_no_answer">The Apple TV didn\'t answer.</string>
+    <!-- Security check: the device didn't prove it's the paired Apple TV. -->
+    <string name="err_no_proof">The Apple TV didn\'t prove who it is.</string>
+    <!-- Security check: its proof couldn't be read. -->
+    <string name="err_proof_unreadable">The Apple TV\'s proof couldn\'t be read.</string>
+    <!-- Security check: it didn't say who it is. -->
+    <string name="err_no_id">The Apple TV didn\'t say who it is.</string>
+    <!-- Security check: its proof wasn't signed. -->
+    <string name="err_no_signature">The Apple TV didn\'t sign its proof.</string>
+    <!-- Security check: a different device answered. -->
+    <string name="err_not_paired_tv">This isn\'t the Apple TV you paired with.</string>
+    <!-- Security check: the signature is wrong. -->
+    <string name="err_signature_mismatch">This Apple TV\'s signature doesn\'t match the pairing.</string>
+    <!-- A saved Apple TV that has lost its pairing. %1$s: its name. -->
+    <string name="not_paired">%1$s isn\'t paired. Choose it to pair.</string>
+    <!-- Another Apple TV with the same name as the paired one. %1$s: that name. -->
+    <string name="different_tv">This is a different Apple TV called %1$s. Tap it to pair.</string>
+    <!-- Line over the touch surface while it connects, and a value in Advanced. -->
+    <string name="connecting">Connecting…</string>
+    <!-- Couldn't connect: no answer. -->
+    <string name="conn_timeout">The Apple TV didn\'t answer. Is it on the same Wi‑Fi?</string>
+    <!-- Couldn't connect: the network can't reach it. -->
+    <string name="conn_unreachable">Couldn\'t reach the Apple TV on the Wi‑Fi.</string>
+    <!-- Couldn't connect, reason unknown. -->
+    <string name="conn_failed">Couldn\'t connect.</string>
+    <!-- Couldn't connect. %1$s: a technical reason, left in English. -->
+    <string name="conn_failed_why">Couldn\'t connect (%1$s).</string>
+    <!-- The connection dropped. -->
+    <string name="conn_lost">Connection lost.</string>
+    <!-- Added after a failure: the line is tappable. -->
+    <string name="tap_to_retry">Tap to retry.</string>
+    <!-- %1$s: what was pressed, from the words below. -->
+    <string name="cmd_offline">%1$s not sent: offline</string>
+    <!-- Sent, but no answer, so it isn't sent again. %1$s: what was pressed. -->
+    <string name="cmd_no_answer">%1$s: no answer, not resent</string>
+    <!-- The Apple TV said no. %1$s: what was pressed. -->
+    <string name="cmd_refused">%1$s refused</string>
+    <!-- Notice: Wake didn't take. -->
+    <string name="didnt_wake">Didn\'t wake</string>
+    <!-- Notice: Sleep didn't take. -->
+    <string name="didnt_sleep">Didn\'t sleep</string>
+    <!-- Notice when unmuting finds the volume at 0. -->
+    <string name="volume_zero">Volume is 0: use the side buttons</string>
+    <!-- Notice: Mute or Unmute wasn't confirmed. %1$s: Mute or Unmute. -->
+    <string name="no_confirmation">%1$s: no confirmation</string>
+    <!-- Notice: muting didn't change the volume. -->
+    <string name="volume_didnt_change">Volume didn\'t change</string>
+    <!-- Notice: unmuting didn't bring the sound back. -->
+    <string name="volume_didnt_return">Volume didn\'t return</string>
+    <string name="btn_up">Up</string>
+    <string name="btn_down">Down</string>
+    <string name="btn_left">Left</string>
+    <string name="btn_right">Right</string>
+    <!-- The remote's Back button, and the arrow at the top left of a screen. -->
+    <string name="back">Back</string>
+    <!-- A tap in the middle of the touch surface. -->
+    <string name="btn_select">Select</string>
+    <!-- The TV button: a tap goes to the Apple TV's home screen. Keep it short, as on Apple's remote. -->
+    <string name="btn_tv">TV</string>
+    <!-- The phone's side button. -->
+    <string name="btn_volume_up">Volume up</string>
+    <!-- The phone's side button. -->
+    <string name="btn_volume_down">Volume down</string>
+    <!-- The Play/Pause button. -->
+    <string name="btn_play_pause">Play or pause</string>
+    <!-- Any other Apple TV button (not shown in the app today). -->
+    <string name="btn_other">Button</string>
+    <!-- Notice word for the −10 button. -->
+    <string name="skip_back">Back 10 s</string>
+    <!-- Notice word for the +10 button. -->
+    <string name="skip_forward">Ahead 10 s</string>
+    <!-- Read out for the −10 button. -->
+    <string name="back_10">Back 10 seconds</string>
+    <!-- Read out for the +10 button. -->
+    <string name="ahead_10">Ahead 10 seconds</string>
+    <!-- Read out for the speaker icon, and a notice word. -->
+    <string name="mute">Mute</string>
+    <!-- Notice word: sound back on. -->
+    <string name="unmute">Unmute</string>
+    <!-- Row and notice word: puts the Apple TV to sleep. -->
+    <string name="sleep">Sleep</string>
+    <!-- Row and notice word: wakes the Apple TV. -->
+    <string name="wake">Wake</string>
+    <!-- Notice word: typing into the Apple TV's text field. -->
+    <string name="typing">Typing</string>
+    <!-- Button and screen title: type into the Apple TV's text field with this phone's keyboard. -->
+    <string name="keyboard">Keyboard</string>
+    <!-- Apple's Control Center, as tvOS calls it in your language. -->
+    <string name="control_center">Control Center</string>
+    <!-- Read out for the power icon, a row, and a screen title. -->
+    <string name="power">Power</string>
+    <!-- Read out for the sliders icon, and its screen's title. -->
+    <string name="menu">Menu</string>
+    <!-- The Apple TV's state. -->
+    <string name="awake">Awake</string>
+    <!-- The Apple TV's state. -->
+    <string name="asleep">Asleep</string>
+    <!-- The Apple TV's state. -->
+    <string name="waking">Waking…</string>
+    <!-- The Apple TV's state. -->
+    <string name="sleeping">Sleeping…</string>
+    <!-- A state that isn't known. -->
+    <string name="unknown">Unknown</string>
+    <!-- Not connected to the Apple TV. -->
+    <string name="offline">Offline</string>
+    <!-- The sound's state. -->
+    <string name="muted">Muted</string>
+    <!-- The sound's state. %1$d: the volume in percent. -->
+    <string name="sound_on">On, %1$d%%</string>
+    <!-- The sound's state. -->
+    <string name="muting">Muting…</string>
+    <!-- The sound's state. -->
+    <string name="unmuting">Unmuting…</string>
+    <!-- Can't be used with this TV. -->
+    <string name="unavailable">Unavailable</string>
+    <!-- While it asks the Apple TV. -->
+    <string name="checking">Checking…</string>
+    <!-- While captions change. -->
+    <string name="switching">Switching…</string>
+    <!-- Read out for the big touch area. -->
+    <string name="touch_surface">Touch surface. Swipe to move, tap to select, hold for options.</string>
+    <!-- Read out: holding in the middle (an app's options). -->
+    <string name="hold_select">Hold select</string>
+    <!-- Grey hint in the middle of the touch surface. Three words, as short as can be. -->
+    <string name="hint_swipe">Swipe · Tap · Hold</string>
+    <!-- The hint when arrows are shown. -->
+    <string name="hint_arrows">Tap an arrow · Tap to select</string>
+    <!-- The hint when arrows and swiping both work. -->
+    <string name="hint_both">Swipe or tap an arrow</string>
+    <!-- Apple's word for subtitles and captions: a row, and read out for the CC button. -->
+    <string name="captions">Captions</string>
+    <!-- Read out for the CC button. %1$s: its setting (Auto, On, Off). -->
+    <string name="captions_state">Captions: %1$s</string>
+    <!-- Read out for the CC button when the app playing has none. -->
+    <string name="no_captions">No captions in this app</string>
+    <!-- Caption setting, under the CC button (about 10 letters). -->
+    <string name="cc_auto">Auto</string>
+    <!-- Caption setting: agrees with Captions. -->
+    <string name="cc_on">On</string>
+    <!-- Caption setting: agrees with Captions. As Apple uses it: parts in another language still show. -->
+    <string name="cc_off">Off</string>
+    <!-- A caption setting the app doesn't know. %1$d: its number. -->
+    <string name="cc_unknown">Unknown (%1$d)</string>
+    <!-- Under Captions in the menu. -->
+    <string name="cc_not_connected">Not connected</string>
+    <!-- Under Captions: the Apple TV said no. -->
+    <string name="cc_refused">Refused</string>
+    <!-- Under Captions: no answer, so it isn't sent again. -->
+    <string name="cc_no_answer">No answer, not resent</string>
+    <!-- Under Captions. %1$s: Refused, or No answer. -->
+    <string name="cc_unread_after">%1$s, couldn\'t read back</string>
+    <!-- Under Captions: the new setting couldn't be read. -->
+    <string name="cc_unread">Couldn\'t read back</string>
+    <!-- Under Captions: nothing changed. -->
+    <string name="cc_unchanged">Unchanged</string>
+    <!-- Row: asks the Apple TV whether it's awake. -->
+    <string name="check">Check</string>
+    <!-- Row and screen title. -->
+    <string name="settings">Settings</string>
+    <!-- Row: whether the grey hint shows on the touch surface. -->
+    <string name="hints">Show hints</string>
+    <!-- Its value: agrees with the row. -->
+    <string name="hints_on">On</string>
+    <!-- Its value: agrees with the row. -->
+    <string name="hints_off">Off</string>
+    <!-- Row and screen title: how the touch surface moves. -->
+    <string name="touchpad">Touchpad</string>
+    <!-- Row: a short buzz on each press. -->
+    <string name="vibration">Vibration</string>
+    <!-- Its value: agrees with the row. -->
+    <string name="vibration_on">On</string>
+    <!-- Its value: agrees with the row. -->
+    <string name="vibration_off">Off</string>
+    <!-- Row and screen title. -->
+    <string name="advanced">Advanced</string>
+    <!-- Row: opens the list of gestures. -->
+    <string name="help">Help</string>
+    <!-- Title of the help screen: what each touch does. -->
+    <string name="gestures">Gestures</string>
+    <!-- Row and screen title. -->
+    <string name="about">About</string>
+    <!-- Touchpad choice. -->
+    <string name="tp_swipe">Swipe</string>
+    <!-- Under it. -->
+    <string name="tp_swipe_detail">Swipe to move</string>
+    <!-- Touchpad choice. -->
+    <string name="tp_arrows">Arrows</string>
+    <!-- Under it. -->
+    <string name="tp_arrows_detail">Tap an edge to move</string>
+    <!-- Touchpad choice: arrows and swiping. -->
+    <string name="tp_both">Both</string>
+    <!-- Under it. -->
+    <string name="tp_both_detail">Arrows and swiping</string>
+    <!-- Read out for the chosen circle. -->
+    <string name="selected">Selected</string>
+    <!-- Read out for the other circles. -->
+    <string name="not_selected">Not selected</string>
+    <!-- Row: the Apple TV's name. -->
+    <string name="name">Name</string>
+    <!-- Row: the Apple TV's model code. -->
+    <string name="model">Model</string>
+    <!-- Row: its address on the network. -->
+    <string name="address">Address</string>
+    <!-- Row: back to the list of Apple TVs. -->
+    <string name="choose_another">Choose another Apple TV</string>
+    <!-- Row and screen title (about 19 letters). -->
+    <string name="forget_pairing">Forget pairing</string>
+    <!-- The question before forgetting. %1$s: the Apple TV's name. -->
+    <string name="forget_question">Forget %1$s? Pairing again needs the code shown on the TV.</string>
+    <!-- Button: forget the pairing. -->
+    <string name="forget">Forget</string>
+    <!-- Row: which iPhone version the remote says it is (switches between two). -->
+    <string name="client">Client</string>
+    <!-- Its usual value. -->
+    <string name="client_standard">Standard</string>
+    <!-- Small bold heading. -->
+    <string name="diagnostics">Diagnostics</string>
+    <!-- Row. -->
+    <string name="connection">Connection</string>
+    <!-- Its value. -->
+    <string name="connected">Connected</string>
+    <!-- Its value. -->
+    <string name="failed">Failed</string>
+    <!-- Row: a technical number. -->
+    <string name="media_flags">Media flags</string>
+    <!-- A value: nothing. -->
+    <string name="none">None</string>
+    <!-- Row: whether an app said what's playing. -->
+    <string name="player">Player</string>
+    <!-- Its value. -->
+    <string name="reported">Reported</string>
+    <!-- Row. -->
+    <string name="playback_rate">Playback rate</string>
+    <!-- Row. -->
+    <string name="playback_state">Playback state</string>
+    <!-- Row: whether the app playing offers captions. -->
+    <string name="captions_offered">Captions offered</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <!-- A value: the app didn't say. -->
+    <string name="not_said">Not said</string>
+    <!-- Row: when the Apple TV last said what's playing. -->
+    <string name="last_update">Last update</string>
+    <!-- Its value. %1$d: seconds. -->
+    <string name="seconds_ago">%1$d s ago</string>
+    <!-- Row. -->
+    <string name="app_version">App version</string>
+    <!-- Row and screen title: technical lines for finding faults. -->
+    <string name="debug_log">Debug log</string>
+    <!-- Button. -->
+    <string name="refresh">Refresh</string>
+    <!-- Button: empties the log. -->
+    <string name="clear">Clear</string>
+    <!-- When the log is empty. -->
+    <string name="empty">Empty</string>
+    <string name="help_swipe">Swipe</string>
+    <string name="help_move">Move</string>
+    <string name="help_tap">Tap</string>
+    <string name="help_hold">Hold</string>
+    <string name="help_options">Options</string>
+    <!-- Holding the TV button. -->
+    <string name="help_hold_tv">Hold TV</string>
+    <!-- The phone's own side buttons. -->
+    <string name="help_side_buttons">Side buttons</string>
+    <string name="help_volume">Volume</string>
+    <!-- The Arrows touchpad choice. -->
+    <string name="help_arrows_touchpad">Arrows touchpad</string>
+    <string name="help_tap_edge">Tap an edge</string>
+    <!-- The CC button set to Off. -->
+    <string name="help_cc_off">CC Off</string>
+    <!-- What Off does: scenes in another language still get subtitles, as Apple does it. -->
+    <string name="help_foreign_parts">Foreign parts still shown</string>
+    <!-- No text field is open on the Apple TV. -->
+    <string name="kb_no_field">No text field open</string>
+    <!-- The Apple TV moved to another text field. -->
+    <string name="kb_other_field">Different field open</string>
+    <string name="kb_not_sent_field">Not sent: different field</string>
+    <string name="kb_not_sent_no_field">Not sent: no field</string>
+    <string name="kb_not_sent_offline">Not sent: offline</string>
+    <string name="kb_dropped">Connection dropped</string>
+    <!-- Grey placeholder in the text box. -->
+    <string name="kb_placeholder">Text for the Apple TV</string>
+    <!-- Read out for the text box. -->
+    <string name="kb_box">Text to type on the Apple TV</string>
+    <!-- Button: brings up this phone's keyboard. -->
+    <string name="show_keyboard">Show keyboard</string>
+    <!-- Button: type into the field the Apple TV has open now. -->
+    <string name="use_this_field">Use this field</string>
+    <!-- Button: closes the keyboard screen. -->
+    <string name="done">Done</string>
+    <!-- Read out for the arrow that turns back a page. -->
+    <string name="page_previous">Previous page</string>
+    <!-- Read out for the arrow that turns to the next page. -->
+    <string name="page_next">Next page</string>
+    <!-- Label over the app's name. -->
+    <string name="about_app">App</string>
+    <!-- Label over the version number. -->
+    <string name="about_version">Version</string>
+    <!-- Label over: Slow Pixels (David Altizer). -->
+    <string name="about_made_by">Made by</string>
+    <!-- Label over the email address to write to. -->
+    <string name="about_questions">Questions</string>
+    <!-- Label over the one-line privacy summary. -->
+    <string name="about_privacy">Privacy</string>
+    <!-- The privacy summary: two short sentences. -->
+    <string name="about_privacy_value">Talks only to your Apple TV on your Wi‑Fi. Nothing is sent to Slow Pixels.</string>
+    <!-- Label over the note that Apple didn't make it. -->
+    <string name="about_unofficial">Unofficial</string>
+    <!-- Apple TV is Apple's trademark. Keep Apple, Apple TV and Mudita as they are. -->
+    <string name="about_unofficial_value">Not made by or affiliated with Apple or Mudita. Apple TV is a trademark of Apple Inc.</string>
+    <!-- Row: opens the privacy policy. -->
+    <string name="doc_privacy">Privacy policy</string>
+    <!-- The privacy policy's screen title: about 19 characters, shorter than the row if need be. -->
+    <string name="doc_privacy_title">Privacy policy</string>
+    <!-- Row: opens the terms of use. -->
+    <string name="doc_terms">Terms of use</string>
+    <!-- The terms' screen title: about 19 characters. -->
+    <string name="doc_terms_title">Terms of use</string>
+    <!-- Row: opens the open-source licence notices. -->
+    <string name="doc_licences">Open-source licences</string>
+    <!-- The licences' screen title: about 19 characters. -->
+    <string name="doc_licences_title">Open-source licences</string>
+    <!-- First line of the privacy policy, terms and licences when the phone isn't in English: they are only in English. -->
+    <string name="doc_in_english">This document is in English.</string>
+    <!-- Row and screen title (about 19 characters): a way to leave a tip. -->
+    <string name="coffee">Buy me a coffee</string>
+    <!-- Sentence at the top of the tip page. %1$s: the app's name. -->
+    <string name="coffee_why">%1$s is free, with no ads or tracking. If it makes your days easier, you can buy me a coffee.</string>
+    <!-- Read out for the QR code. -->
+    <string name="coffee_code">A code that opens slowpixels.com/coffee</string>
+    <!-- Line under the QR code. -->
+    <string name="coffee_scan">Scan it with another phone</string>
+    <!-- First line of the credits, in plain type. The next line, in bold, is the name. -->
+    <string name="credits_made_with_love">Made with love for the Mudita Kompakt</string>
+    <!-- Second line of the credits, in bold. -->
+    <string name="credits_by">by David Altizer</string>
+    <!-- Luke 11:9, on three short centred lines (each \n starts one), from a Bible your language's churches know. -->
+    <string name="credits_verse">“Seek and you will find;\nknock and the door\nwill be opened to you.”</string>
+    <!-- Where the verse is from. -->
+    <string name="credits_verse_reference">Luke 11:9</string>
+</resources>

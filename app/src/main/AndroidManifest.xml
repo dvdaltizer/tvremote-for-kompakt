@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The one permission: talking to the Apple TV on the Wi-Fi. Finding it (Bonjour) goes through Android's NsdManager,
+         which needs nothing more on Android 12. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/remote"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Remote">
+        <!-- Buttons (app.kompaktkeys) leaves the side keys to Remote: they're the TV's volume here (MainActivity.onKeyDown). -->
+        <meta-data android:name="app.kompaktkeys.keys" android:value="app" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
